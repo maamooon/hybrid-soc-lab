@@ -1,0 +1,61 @@
+<group name="lab_soc,windows,">
+
+  <!-- New local user account created - Event ID 4720 -->
+  <rule id="100001" level="12">
+    <if_sid>60106</if_sid>
+    <field name="win.system.eventID">^4720$</field>
+    <description>SOC Lab: New local user account created</description>
+    <mitre>
+      <id>T1136.001</id>
+    </mitre>
+  </rule>
+
+  <!-- User added to Administrators group - Event ID 4732 -->
+  <rule id="100002" level="14">
+    <if_sid>60144</if_sid>
+    <description>SOC Lab: User added to Administrators group</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+  </rule>
+
+  <!-- SMB brute force - multiple logon failures -->
+  <rule id="100004" level="13" frequency="5" timeframe="60">
+    <if_matched_sid>60122</if_matched_sid>
+    <description>SOC Lab: SMB brute force attack detected - multiple failures</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+  </rule>
+
+  <!-- Account lockout - Event ID 4740 -->
+  <rule id="100005" level="14">
+    <if_sid>60115</if_sid>
+    <field name="win.system.eventID">^4740$</field>
+    <description>SOC Lab: Account locked out after multiple failed attempts</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+
+  <!-- Successful remote logon via WinRM - Event ID 4624 Type 3 -->
+  <rule id="100006" level="12">
+    <if_sid>60106</if_sid>
+    <field name="win.system.eventID">^4624$</field>
+    <field name="win.eventdata.logonType">^3$</field>
+    <description>SOC Lab: Remote logon success - possible WinRM/lateral movement</description>
+    <mitre>
+      <id>T1021.006</id>
+    </mitre>
+  </rule>
+
+  <!-- Windows Defender disabled - Event ID 5001 -->
+  <rule id="100007" level="15">
+    <if_sid>60009</if_sid>
+    <description>SOC Lab: Windows Defender real-time protection disabled</description>
+    <mitre>
+      <id>T1562.001</id>
+    </mitre>
+  </rule>
+
+</group>
