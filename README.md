@@ -16,7 +16,7 @@
 
 <br/>
 
-| 🎯 12+ Techniques Simulated | 🗂️ 9 MITRE Tactics Covered | ⚡ MTTD < 60 Seconds | 📋 3 Custom Wazuh Rules |
+| 🎯 4 Techniques Simulated | 🗂️ 9 MITRE Tactics Covered | ⚡ MTTD < 60 Seconds | 📋 3+ Custom Wazuh Rules |
 |:---:|:---:|:---:|:---:|
 
 </div>
@@ -245,7 +245,7 @@ hybrid-soc-mitre-lab/
 
 ## 📄 Full Report
 
-The complete technical report (40+ pages) covers the full kill chain with annotated screenshots, alert analysis, MITRE mapping table, and remediation recommendations.
+The complete technical report covers the full kill chain with annotated screenshots, alert analysis, MITRE mapping table, and remediation recommendations.
 
 📥 **[Download PDF Report](report/Mamoon_SOC_MITRE_Report.pdf)**
 
@@ -254,7 +254,7 @@ The complete technical report (40+ pages) covers the full kill chain with annota
 ## 👤 Author
 
 **Mamoon Ahmad**
-BSc Computer Science — FAST NUCES Lahore (2022–2026)
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-maamooon-181717?style=flat-square&logo=github)](https://github.com/maamooon)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maamooon-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/maamooon)
@@ -263,5 +263,4 @@ BSc Computer Science — FAST NUCES Lahore (2022–2026)
 ---
 
 <div align="center">
-<sub>Built for learning. Documented for the blue team community.</sub>
 </div>
